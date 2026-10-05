@@ -11,11 +11,13 @@ Git is a "save history" for a project, like version history in Google Docs. It r
 
 GitHub is the website where that project is stored online so teams can share it. It hosts the project and allows for easier interaction with the project 
 
-#### Installing Git
+### Installing Git
 
 ##### Windows
 1. Go to the [Git for Windows page]
-2. Select the Standalone Installer download link for your system 
+2. Select the Standalone Installer download link for your system
+3. Go to the location that you downloaded the Installer and run it
+4. Once you have completed the installer, press the windows key and type "Git Bash". If this pops up then you has successfully installed git. 
 ##### Mac
 Step 1: Install Homebrew
 
@@ -34,6 +36,14 @@ Step 2: Install Git
 
 ##### Linux 
 If you are using Linux, I think you got this covered. 
+
+### Using Git/GitHub 
+
+Once you have installed Git we need to clone the repository. Cloning means to have a local copy of the project on your own computer. 
+
+
+
+
 
 
 
