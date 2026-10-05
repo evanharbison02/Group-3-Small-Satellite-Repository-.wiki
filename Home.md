@@ -18,6 +18,7 @@ GitHub is the website where that project is stored online so teams can share it.
 2. Select the Standalone Installer download link for your system
 3. Go to the location that you downloaded the Installer and run it
 4. Once you have completed the installer, press the windows key and type "Git Bash". If this pops up then you has successfully installed git. 
+5. Open "Git Bash" for the later steps
 ##### Mac
 Step 1: Install Homebrew
 
@@ -40,6 +41,33 @@ If you are using Linux, I think you got this covered.
 ### Using Git/GitHub 
 
 Once you have installed Git we need to clone the repository. Cloning means to have a local copy of the project on your own computer. 
+
+Step 1: Prepping your copy 
+
+1. In the Terminal or Git Bash run the clear command 
+```
+clear
+```
+2. After you run the command go to the location that you want to save the project
+3. You will then need to copy the path to that location and get to that location 
+    - Windows: 
+         1. Left click the file where you'll save it 
+         2. then Right click the file and select "Copy as Path" 
+         3. Go back to Git Bash
+
+    - Mac: 
+         1. Right click the destination
+         2. Select "Copy as Pathname" 
+         3. Go back to your Terminal
+4. You will need to change you location to where you want your project to be. Run the following command.  
+```
+cd [your coped path here] 
+```
+```
+Mac Ex: cd /Users/username/Documents/Sat_Project
+Windows Ex: cd "C:\Users\username\Documents\Sat_Project"
+```
+
 
 
 
