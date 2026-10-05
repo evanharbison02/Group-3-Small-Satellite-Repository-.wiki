@@ -68,6 +68,9 @@ Mac Ex: cd /Users/username/Documents/Sat_Project
 Windows Ex: cd "C:\Users\username\Documents\Sat_Project"
 ```
 
+Step 2: Using GitHub
+
+1. You will need to create an GitHub account 
 
 
 
