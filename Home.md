@@ -68,9 +68,39 @@ Mac Ex: cd /Users/username/Documents/Sat_Project
 Windows Ex: cd "C:\Users\username\Documents\Sat_Project"
 ```
 
-Step 2: Using GitHub
+Step 2: Setting up your GitHub
 
-1. You will need to create an GitHub account 
+1. Create an GitHub account
+   - use your school email 
+   - I suggest that you sent up dual factor and use okta
+   - I also suggest creating a recovery key and saving it in a safe place on you computer 
+2. Generate an SSH key 
+   - You will need to generate an SSH key. 
+   - Follow the [Connect with SSH] guide till you reach step "Testing your SSH connection" 
+3. Create a personal access token (PAT)
+   - go to Setting -> Credentials
+   - select Personal access tokens (classic)
+   - then select generate new token and then select generate new token (classic)
+   - fill in the token information
+     - give it a unique name 
+     - set expiration to no expiration
+     - and then select all the options
+       - if this was a "real" Repo this wouldn't be safe to do but, for this I don't care
+   - you will then need copy that token into some where safe on your computer. I suggest you create a text document and save it in there
+   - this will be use in the cloning of the Repository aka Repo
+
+Step 3: Cloning the Repo
+
+1. If not there already go to the location that you want to save your copy of the repo i your Terminal (Mac) or Git Bash (Windows)
+2. you will then need to run this command
+```
+git clone [Project url]
+```
+    - the url can be found by going to the project page and selecting 
+      - code -> HTTPS -> then selecting to option to copy to clipboard
+ 
+ 
+
 
 
 
@@ -82,3 +112,4 @@ Step 2: Using GitHub
 [Git for Windows page]:https://git-scm.com/install/windows
 [Git for Mac page]:https://git-scm.com/install/mac
 [Homebrew]:https://brew.sh/
+[Connect with SSH]:https://docs.github.com/en/authentication/connecting-to-github-with-ssh
