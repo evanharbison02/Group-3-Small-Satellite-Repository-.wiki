@@ -96,8 +96,30 @@ Step 3: Cloning the Repo
 ```
 git clone [Project url]
 ```
-    - the url can be found by going to the project page and selecting 
-      - code -> HTTPS -> then selecting to option to copy to clipboard
+   - the url can be found by going to the project page and selecting 
+     - code -> HTTPS -> then selecting to option to copy to clipboard
+3. You will then be asked to enter your GitHub Username and token
+   - type your Username and press enter 
+   - copy your PAT token and paste it when asked 
+4. Check if a new folder has been created at that location. Run this command 
+```
+ls 
+``` 
+   - if this returns "Group-3-Small-Satellite-Repository-/" then the Repo has been cloned successfully 
+
+Step 4: Install VS-Code for Git
+
+We will use VS-Code to edit our code and interact with our Repo
+
+1. Install VS-Code on with the [following link]
+2. After you install VS-Code you will need to connect your Git Hub account to it 
+   - Follow [VS-Code Git Hub Setup] till you reach "setting up repository" step
+3. Check if things are done creating by going to the README file with the asci art and type in the bottom your name 
+4. Save then got to "Source control" section 
+5. Move your mouse over the README file and select the plus sign that says "Stage Changes" 
+6. There will be a text box at the top, write a short description of what you have done 
+7. 
+
  
  
 
@@ -113,3 +135,5 @@ git clone [Project url]
 [Git for Mac page]:https://git-scm.com/install/mac
 [Homebrew]:https://brew.sh/
 [Connect with SSH]:https://docs.github.com/en/authentication/connecting-to-github-with-ssh
+[following link]: https://code.visualstudio.com/
+[VS-Code Git Hub Setup]: https://code.visualstudio.com/docs/sourcecontrol/github
