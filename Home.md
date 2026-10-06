@@ -19,6 +19,6 @@ This will include a
  
 
 [Startup Guide]:https://github.com/evanharbison02/Group-3-Small-Satellite-Repository-/wiki/Start%E2%80%90up-Guide
-[Repository Conduct Guide]:
-[Programmer's Manual]:
-[User Manual]:
+[Repository Conduct Guide]:https://github.com/evanharbison02/Group-3-Small-Satellite-Repository-/wiki/Repository-Conduct-Guide
+[Programmer's Manual]:https://github.com/evanharbison02/Group-3-Small-Satellite-Repository-/wiki/Programmer's-Manual
+[User Manual]:https://github.com/evanharbison02/Group-3-Small-Satellite-Repository-/wiki/User-Manual
