@@ -1,8 +1,12 @@
 # Programmer's Manual
+This manual documents the functions, data types, and interfaces in the satellite system's source code. It is meant to help future programmers understand, modify, and extend the system by explaining how the code is designed.
 
-This manual provides documentation for all functions, data types, and interfaces for the satellite's system source code. It is intended to understand, modify, or extend the system. The intended use of the document is to provide information about the design of the satellite's system code so that future programmers can easily work with the system 
+The manual is split into two sections:
 
-The manual has been separated into two distinct sections; the Satellite's source code and the Ground Station's source code. Both serve different functionalities for the mission and thusly use different functions, data types, interfaces, algorithms, and logic. Any distinction between each will be noted in their respective section in the manual.     
+- **Satellite source code**
+- **Ground Station source code**
+
+Each serves a different function in the mission, so each uses its own functions, data types, interfaces, algorithms, and logic. Any differences between the two are noted in the relevant section.
 
 ## Satellite
 
@@ -10,18 +14,51 @@ The manual has been separated into two distinct sections; the Satellite's source
  
 
 ## Ground Station
+Although it is a sub-system of the CubeSat design, its source code is structured differently enough that it should be treated as a separate embedded device.
 
-Though a sub-system in the CubeSat design, it holds enough differences in the source code structure to be categorized as a separate imbedded device. 
+### Command Structure and Mapping
 
-### Command Structure and Mapping 
+Commands are covered in more detail in the Ground Station's source libraries section. Before then, it helps to understand how commands are structured and mapped, especially if you ever need to create a new one. Knowing these rules will help you build commands that match both the user experience and the source code logic.
 
-Commands are separated into two types
-- Command Name
-- Command Arguments 
+Every command has two parts:
 
-#### Names 
-Command names can be thought of as the direct action you wish the satellite to take. Ex: "Go" 
+- **Command name**: the action the satellite should take
+- **Command arguments**: the details that modify that action
 
+#### Command Names
+
+A command name is the action you want the satellite to perform.
+
+Examples:
+
+- "Go to..."
+- "Walk the..."
+- "Talk with..."
+
+#### Command Arguments
+
+Arguments modify or give detail to the action. A command can take **no arguments or up to two**, which is the limit in our Ground Station.
+
+Examples:
+
+- "Go to the **_beach_**" (one argument)
+- "Walk the **_dog_**" (one argument)
+- "Talk with your **_brother_** and **_sister_**" (two arguments)
+- "Go" (no arguments)
+
+#### Real-World Example
+
+Take the instruction: "**_Go to_** the **_store_** and get **_milk_**."
+
+- Command name: **_Go to_**
+- Argument 1: **_store_**
+- Argument 2: **_milk_**
+
+Each of these parts is called a **token**. Using these tokens, the command for the Ground Station would look like this:
+
+```
+Go2 store milk
+```
 
 ### Source Libraries
 
