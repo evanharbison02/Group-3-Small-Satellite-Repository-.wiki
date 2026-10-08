@@ -13,6 +13,16 @@ The manual has been separated into two distinct sections; the Satellite's source
 
 Though a sub-system in the CubeSat design, it holds enough differences in the source code structure to be categorized as a separate imbedded device. 
 
+### Command Structure and Mapping 
+
+Commands are separated into two types
+- Command Name
+- Command Arguments 
+
+#### Names 
+Command names can be thought of as the direct action you wish the satellite to take. Ex: "Go" 
+
+
 ### Source Libraries
 
   
