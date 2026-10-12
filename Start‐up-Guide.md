@@ -150,9 +150,20 @@ We will use VS Code to edit our code and interact with our repo.
    - Select "Commit & Sync".
 8. You will then see a new dot added to the graph below. This is the "commit tree".
 
+## Other Useful Resources
+
+- [Git Cheat Sheet]
+   - You will interact with Git mainly with VS Code, but this will be helpful understanding what these commands mean   
+- [Linux Commands Cheat Sheet]
+   - This should help you understanding and knowing the commands that I have told you to run in your Terminal or Git Bash  
+   - **Note**: There are a lot of commands that you may not use but should be helpful nonetheless. 
+
+  
 [Git for Windows page]: https://git-scm.com/install/windows
 [Git for Mac page]: https://git-scm.com/install/mac
 [Homebrew]: https://brew.sh/
 [Connect with SSH]: https://docs.github.com/en/authentication/connecting-to-github-with-ssh
 [following link]: https://code.visualstudio.com/
 [VS Code GitHub setup]: https://code.visualstudio.com/docs/sourcecontrol/github
+[Git Cheat Sheet]: https://git-scm.com/cheat-sheet
+[Linux Commands Cheat Sheet]: https://www.geeksforgeeks.org/linux-unix/linux-commands-cheat-sheet/
