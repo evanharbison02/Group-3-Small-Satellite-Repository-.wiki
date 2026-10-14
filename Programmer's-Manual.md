@@ -8,12 +8,12 @@ The manual is split into two sections:
 
 Each serves a different function in the mission, so each uses its own functions, data types, interfaces, algorithms, and logic. Any differences between the two are noted in the relevant section.
 
-## Satellite
+## Satellite System
 
 ### Source Libraries 
  
 
-## Ground Station
+## Ground Station System
 Although it is a sub-system of the CubeSat design, its source code is structured differently enough that it should be treated as a separate embedded device.
 
 ### Command Structure and Mapping
