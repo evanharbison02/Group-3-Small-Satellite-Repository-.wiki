@@ -3,8 +3,8 @@ This manual documents the functions, data types, and interfaces in the satellite
 
 The manual is split into two sections:
 
-- **Satellite source code**
-- **Ground Station source code**
+- **Satellite System source code**
+- **Ground Station System source code**
 
 Each serves a different function in the mission, so each uses its own functions, data types, interfaces, algorithms, and logic. Any differences between the two are noted in the relevant section.
 
