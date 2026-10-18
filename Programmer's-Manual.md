@@ -11,6 +11,14 @@ Each serves a different function in the mission, so each uses its own functions,
 ## Satellite System
 
 ### Source Libraries 
+
+#### Comhand.h
+
+#### Logger.h  
+
+#### Power.h
+
+#### Types.h
  
 
 ## Ground Station System
@@ -61,5 +69,25 @@ Go2 store milk
 ```
 
 ### Source Libraries
+
+#### Comhand.h 
+
+##### parse_command()
+
+&emsp;_int parse_command( const char __*input__, command_t __cmd__)_
+
+<u>Function:</u>\
+Used to tokenize and parse a raw command string to a pointer to the correct *command_t* struct. Returns a *int* value based on success 
+
+<u>Parameter:</u>\
+__const char **input*__: a char sting pointer that represents the raw command sting read\
+__command_t *cmd*__: a "blank" command_t struct to be populated with the paresed data
+ 
+<u>Implementation:</u>\
+Used to populate a *command_t* struct pointer to be used by the command handling fucntion. Preforms lexical and syntax analyze with the assistance from helper functions and data types with in the library's code 
+
+#### Logger.h  
+
+#### Types.h
 
   
