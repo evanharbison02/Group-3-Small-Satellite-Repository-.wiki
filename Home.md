@@ -13,12 +13,14 @@ The following pages are associated with documentation related to the project's s
 
 This will include a 
 - [Repository Conduct Guide] 
-- [Programmer's Manual] 
+- [Satellite System Manual]
+- [Ground Station System Manual]
 - [User Manual]
 - and other useful information 
  
 
 [Startup Guide]:https://github.com/evanharbison02/Group-3-Small-Satellite-Repository-/wiki/Start%E2%80%90up-Guide
 [Repository Conduct Guide]:https://github.com/evanharbison02/Group-3-Small-Satellite-Repository-/wiki/Repository-Conduct-Guide
-[Programmer's Manual]:https://github.com/evanharbison02/Group-3-Small-Satellite-Repository-/wiki/Programmer's-Manual
+[Satellite System Manual]:https://github.com/evanharbison02/Group-3-Small-Satellite-Repository-/wiki/Programmer's-Manual-(Satellite-System)
+[Ground Station System Manual]:https://github.com/evanharbison02/Group-3-Small-Satellite-Repository-/wiki/Programmer's-Manual-(Ground-Station-System)
 [User Manual]:https://github.com/evanharbison02/Group-3-Small-Satellite-Repository-/wiki/User-Manual

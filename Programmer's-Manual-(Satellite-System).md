@@ -1,5 +1,5 @@
 # Satellite System Programmer's Manual
-This manual documents the functions, data types, and interfaces in the satellite system's source code. It is meant to help future programmers understand, modify, and extend the system by explaining how the code is designed.
+This manual documents the functions, data types, and interfaces in the satellite system's source code. It is meant to help future programmers understand, modify, and extend the system by explaining how the code is designed and implemented.
 
 The manual is split into two sections:
 

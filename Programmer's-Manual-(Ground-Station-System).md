@@ -1,5 +1,5 @@
 # Ground Station System Programmer's Manual
-
+This manual documents the functions, data types, and interfaces in the ground station system's source code. It is meant to help future programmers understand, modify, and extend the system by explaining how the code is designed and implemented 
 
 ## Command Structure and Mapping
 
