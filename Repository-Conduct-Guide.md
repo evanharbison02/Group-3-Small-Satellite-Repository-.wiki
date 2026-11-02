@@ -1,16 +1,35 @@
 # Repository Conduct Guide
 
-The following is a set of rules for that each member of the team must follow when participating in the development of the Satellite's code base. In addition this will also include the life cycle of the repository and action plans for posable events.
+This guide sets out the rules that every team member must follow when contributing to the Satellite codebase. It also covers the repository life cycle and action plans for possible events.
 
-## Code Base Best Praticies
+## Codebase Best Practices
 
-### Pre Commit Check 
+### Pre-Commit Check
 
-Each member of the team must complete a pre commit check before any changes are pushed. 
+Each team member must complete a pre-commit check before pushing any changes.
 
-These include 
-- Code must have correct and meaning comments 
-- Variable names must have unique and meaningful names 
-- Variables, functions, types, structs, and typedefs must follow the snake_case naming convention 
-- Ensure that wiki documentation is updated to reflect the changes made     
- 
+#### Code standards
+
+- Comments must be accurate and meaningful.
+  - Not every line needs a comment.
+  - Add comments where the code could be misunderstood, and update them when the code changes.
+- Names must be descriptive and unambiguous within their scope.
+- Variables, functions, types, structs, and typedefs must use `snake_case`.
+
+#### Process
+
+- Update the wiki documentation to reflect your changes.
+- Update Doxygen comments in header files to reflect your changes.
+- Ensure your code is functional before pushing, especially when pushing a large set of changes. At minimum, it must build and pass existing tests (if avaliable).
+  - Exceptions may be made when:
+    - The code is nearly complete but has a few minor issues outside your control (for example, an upstream dependency or unavailable hardware).
+    - The work is being handed off to another team member for debugging or completion.
+  - When an exception applies, push to a feature branch (not `main`) and state in the commit message or PR description what is incomplete and who is taking it over.
+
+## Repository Life Cycle
+
+_TODO_
+
+## Action Plans for Possible Events
+
+_TODO_
