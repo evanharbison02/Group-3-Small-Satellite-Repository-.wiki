@@ -20,6 +20,7 @@ Each team member must complete a pre-commit check before pushing any changes.
 
 - Update the wiki documentation to reflect your changes.
 - Update Doxygen comments in header files to reflect your changes.
+  - **Tip:** Copy the changed fucntions' code into the AI Agent of your choice and ask it to give you Doxygen comments. Then paste it into the header file and ensure that it matches previous Doxygen comments. 
 - Ensure your code is functional before pushing, especially when pushing a large set of changes. At minimum, it must build and pass existing tests (if avaliable).
   - Exceptions may be made when:
     - The code is nearly complete but has a few minor issues outside your control (for example, an upstream dependency or unavailable hardware).

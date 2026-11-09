@@ -224,9 +224,9 @@ Uses a *uint8_t* underlying type like *command_id*. *MESS_CONT* is always the la
 
 ### Radio.h
  
+### Led.h
 
-## Ground Station System
-Although it is a sub-system of the CubeSat design, its source code is structured differently enough that it should be treated as a separate embedded device.
+### Logger.h
 
 
   

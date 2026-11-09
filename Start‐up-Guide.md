@@ -150,6 +150,8 @@ We will use VS Code to edit our code and interact with our repo.
    - Select "Commit & Sync".
 8. You will then see a new dot added to the graph below. This is the "commit tree".
 
+**Note:** You may want to install Microsoft's C/C++ Extension Pack. This is not required, but will make development a little easier. You will need to have a C/C++ compiler installed for the extenstion to work. Don't worry there are instruction on how to install one in the Extension description 
+
 ## Other Useful Resources
 
 - [Git Cheat Sheet]
