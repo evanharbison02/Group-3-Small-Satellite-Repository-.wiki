@@ -1,4 +1,7 @@
-# Group 3 Small-Satellite Repository's Wiki
+
+<img width="843.33" height="240" alt="Zenith Horz Color" src="https://github.com/user-attachments/assets/78ce2474-6995-4e9d-9063-f67cfebe8fe5" />
+
+# Team Zenith's Small Satellite Repository Wiki
 
 The following is a Wiki WVU's Small Satellite Group 3. This will include any in-depth documentations and or how-to guides for getting started. This will be periodically updated as the project goes on. 
 
