@@ -19,7 +19,6 @@ This will include a
 - [Satellite System Manual]
 - [Ground Station System Manual]
 - [User Manual]
-- and other useful information 
  
 
 [Startup Guide]:https://github.com/evanharbison02/Group-3-Small-Satellite-Repository-/wiki/Start%E2%80%90up-Guide

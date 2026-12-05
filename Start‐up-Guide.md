@@ -25,7 +25,7 @@ GitHub is the website where the project is stored online so teams can share it. 
 **Step 1: Install Homebrew**
 
 1. Open the Terminal app (press Cmd + Space, type "Terminal", and press Enter).
-2. Go to [Homebrew] and copy the line of text under "Install Homebrew".
+2. Then go to the [Homebrew website] and copy the line of text under "Install Homebrew".
 3. Paste it into Terminal and press Enter.
 4. If asked for your password, type it and press Enter. Nothing will show on screen as you type, which is normal.
 5. This may take a while, so be patient. When it finishes, follow any "Next steps" instructions it prints, then keep Terminal open.
@@ -102,7 +102,8 @@ Once you have installed Git, you need to clone the repository. Cloning means mak
    - Follow the [Connect with SSH] guide until you reach the "Testing your SSH connection" step.
    - **Note**: It is likely for this to be used but will safe time if needed later down the line. 
 2. Create a personal access token (PAT).
-   - Go to Settings -> Developer settings.
+   - Go to Settings -> Developer settings 
+     - **Note:** It is are the very end of the page on the left.
    - Select Personal access tokens, then Tokens (classic).
    - Select Generate new token, then Generate new token (classic).
    - Fill in the token information:
@@ -166,7 +167,7 @@ We will use VS Code to edit our code and interact with our repo.
   
 [Git for Windows page]: https://git-scm.com/install/windows
 [Git for Mac page]: https://git-scm.com/install/mac
-[Homebrew]: https://brew.sh/
+[Homebrew Website]: https://brew.sh/
 [Connect with SSH]: https://docs.github.com/en/authentication/connecting-to-github-with-ssh
 [following link]: https://code.visualstudio.com/
 [VS Code GitHub setup]: https://code.visualstudio.com/docs/sourcecontrol/github
