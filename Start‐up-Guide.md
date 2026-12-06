@@ -151,7 +151,9 @@ We will use VS Code to edit our code and interact with our repo.
    - Select "Commit & Sync".
 8. You will then see a new dot added to the graph below. This is the "commit tree".
 
-**Note:** You may want to install Microsoft's C/C++ Extension Pack. This is not required, but will make development a little easier. You will need to have a C/C++ compiler installed for the extenstion to work. Don't worry there are instruction on how to install one in the Extension description 
+**Note:** You may want to install Microsoft's C/C++ Extension Pack. This is not required, but will make development a little easier. You will need to have a C/C++ compiler installed for the extension to work. Don't worry there are instruction on how to install one in the Extension description 
+
+**Note:** You are not required to use VS Code for development but I would highly recommend using it, any text editor will do. It is important to note that the Arduino IDE will not place some of the folders in your workspace. If you do not chose to use VS Code you will need to use GitHub Desktop to use Git. Follow this [GitHub Desktop install guide]. 
 
 ## Other Useful Resources
 
@@ -171,6 +173,7 @@ We will use VS Code to edit our code and interact with our repo.
 [Connect with SSH]: https://docs.github.com/en/authentication/connecting-to-github-with-ssh
 [following link]: https://code.visualstudio.com/
 [VS Code GitHub setup]: https://code.visualstudio.com/docs/sourcecontrol/github
+[GitHub Desktop install guide]:https://docs.github.com/en/desktop/installing-and-authenticating-to-github-desktop/installing-github-desktop
 [Git Cheat Sheet]: https://git-scm.com/cheat-sheet
 [Linux Commands Cheat Sheet]: https://www.geeksforgeeks.org/linux-unix/linux-commands-cheat-sheet/
 [Markdown Cheat Sheet]: https://github.com/adam-p/markdown-here/wiki/markdown-cheatsheet
