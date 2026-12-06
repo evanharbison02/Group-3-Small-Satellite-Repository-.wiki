@@ -1,6 +1,30 @@
 # Ground Station System Programmer's Manual
 This manual documents the functions, data types, and interfaces in the ground station system's source code. It is meant to help future programmers understand, modify, and extend the system by explaining how the code is designed and implemented 
 
+The manual is split into two sections:
+
+- **Satellite System source code**
+- **Ground Station System source code**
+
+Each serves a different function in the mission, so each uses its own functions, data types, interfaces, algorithms, and logic. Any differences between the two are noted in the relevant section.
+
+## Development Methodology 
+
+### A Typical Workflow
+
+1. **Pull** the latest changes so you start from the most recent version.
+2. Make your changes on your computer. If the work is large or unfinished, it is suggested to do it on a **feature branch** rather than `main`.
+3. **Commit** your changes with a clear message describing what you changed and why.
+4. Complete the [Pre-Commit Check][1] in the [Repository Conduct Guide][2] .
+5. **Push** your commits to GitHub.
+
+### Tips for Beginners
+
+- **Commit often.** Small commits with clear messages are easier to understand and easier to undo than one huge commit.
+- **Pull before you start working.** This reduces the chance of conflicts with a teammate's changes.
+- **Do not panic if something goes wrong.** Because Git keeps a history of every change, almost anything can be recovered. If you are unsure, ask the team before trying to fix it yourself.
+- If Git won't let you switch branches because of unsaved changes, commit them or stash them first.
+
 ## Command Structure and Mapping
 
 Commands are covered in more detail in the Ground Station's source libraries section. Before then, it helps to understand how commands are structured and mapped, especially if you ever need to create a new one. Knowing these rules will help you build commands that match both the user experience and the source code logic.
@@ -51,7 +75,9 @@ Go2 store milk
 
 #### argToDirection( )
  
-&emsp;_**static** direction argToDirection(argument_id __arg__)_
+```cpp
+static direction argToDirection(argument_id arg)
+```
  
 <u>Function:</u>
 Converts a command argument token into a rotation direction value\
