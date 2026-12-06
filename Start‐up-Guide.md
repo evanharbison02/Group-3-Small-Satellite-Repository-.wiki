@@ -64,7 +64,7 @@ Besides storing the code, GitHub also provides:
 3. If it asks any questions, answer "yes".
 4. To confirm it worked, type the following and press Enter. If you see a version number, you're all set.
 
-```
+```zsh
 git --version
 ```
 
@@ -74,13 +74,13 @@ If you are using Linux, I think you have this covered.
 
 ## Part 2: Setting Up Your Project Location
 
-Once you have installed Git, you need to clone the repository. Cloning means making a local copy of the project on your own computer.
+Once you have installed Git, you need to clone the repository.
 
 ### Step 1: Prepare your copy
 
 1. In Terminal or Git Bash, run the `clear` command:
 
-   ```
+   ```Bash
    clear
    ```
 
@@ -102,13 +102,13 @@ Once you have installed Git, you need to clone the repository. Cloning means mak
 
    Mac example:
 
-   ```
+   ```zsh
    cd /Users/username/Documents/Sat_Project
    ```
 
    Windows example:
 
-   ```
+   ```Bash
    cd "C:\Users\username\Documents\Sat_Project"
    ```
 
@@ -146,7 +146,7 @@ Once you have installed Git, you need to clone the repository. Cloning means mak
 1. If you are not already there, go to the location where you want to save your copy of the repo in Terminal (Mac) or Git Bash (Windows).
 2. Run this command:
 
-   ```
+   ```bash
    git clone https://github.com/evanharbison02/Group-3-Small-Satellite-Repository-.git
    ```
 
@@ -156,7 +156,7 @@ Once you have installed Git, you need to clone the repository. Cloning means mak
    - Copy your PAT and paste it when asked.
 4. Check that a new folder has been created at that location by running this command:
 
-   ```
+   ```bash
    ls
    ```
 

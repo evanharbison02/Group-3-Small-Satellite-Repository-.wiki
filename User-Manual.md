@@ -45,7 +45,7 @@ Type the command name, followed by its arguments, separated by spaces, and press
 #### List of Commands 
 | Command Name | Arguments | Description | Example |
 |---|---|---|---|
-| Help | none | prints out the lsit of commands, arguments, and a short dercription of each command | Help |
-| Set | Safe, Standby, Sci | Will allow the user to select the LED display options depending on selected argument | Set Standby |
-| Run | X, Y, Z, CC, CW | Will allow the user to control the attitude of the Satalite. Command will include an axis followed by a direction | Run Y CW |  
-| Stop | none | Will stop the attitude control subsystem from running | Stop |
+| Help | none | prints out the lsit of commands, arguments, and a short dercription of each command | `Help` |
+| Set | Safe, Standby, Sci | Will allow the user to select the LED display options depending on selected argument | `Set Standby` |
+| Run | X, Y, Z, CC, CW | Will allow the user to control the attitude of the Satalite. Command will include an axis followed by a direction | `Run Y CW` |  
+| Stop | none | Will stop the attitude control subsystem from running | `Stop` |

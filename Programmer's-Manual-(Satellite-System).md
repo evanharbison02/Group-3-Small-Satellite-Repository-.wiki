@@ -31,7 +31,9 @@ Each serves a different function in the mission, so each uses its own functions,
 
 #### argToDirection( )
  
-&emsp;_**static** direction argToDirection(argument_id __arg__)_
+```cpp
+static direction argToDirection(argument_id arg)
+```
  
 <u>Function:</u>
 Converts a command argument token into a rotation direction value\
@@ -49,7 +51,9 @@ This is a static function which is located only in the .cpp file of the source c
 
 #### is_axis( )
 
-&emsp;_**static** bool is_axis(argument_id __a__)_
+```cpp
+static bool is_axis(argument_id a)
+```
  
 <u>Function:</u>
 Determins if a given command argument token is an axis token\
@@ -69,7 +73,9 @@ This is a static function which is located only in the .cpp file of the source c
  
 #### find_command( )
  
-&emsp;_**static** command_id find_command(const char __*tok__)_
+```cpp
+static command_id find_command(const char *tok)
+```
  
 <u>Function:</u>
 Searchs though the command table to determine if a given command token is located in the command tabel\
@@ -87,7 +93,9 @@ This is a static function which is located only in the .cpp file of the source c
 
 #### find_argument( )
 
-&emsp;_**static** argument_id find_argument(const char __*tok__)_
+```cpp
+static argument_id find_argument(const char *tok)
+```
  
 <u>Function:</u>
 Searchs though the arguments table to determine if a given command argument token is located in the arguments tabel\
@@ -105,7 +113,9 @@ This is a static function which is located only in the .cpp file of the source c
 
 #### read_input( )
 
-&emsp;_bool read_input(char* __buf__, size_t __buf_size__)_
+```cpp
+bool read_input(char* buf, size_t buf_size)
+```
  
 <u>Function:</u>
 Used to read one line of user input from the serial port into a character string and returns a boolean value to denote success.\
@@ -117,9 +127,13 @@ _size_t ___buf_size____: The total size of the string buffer in bytes, including
 <u>Implementation:</u>\
 Clears *buf*, then reads from *Serial* until a newline is received, *buf_size - 1* bytes have been read, or the serial read times out. The newline is not stored and a trailing carriage return is removed, so both *\n* and *\r\n* line endings are accepted. The result is always null-terminated and is later parsed by the system's program in the main file. Returns true if the line contains at least one character, and false if the line was empty.
 
+&nbsp;
+
 #### parse_command( )
 
-&emsp;_int parse_command( const char __*input__, command_t __*cmd__)_
+```cpp
+int parse_command( const char *input, command_t *cmd)
+```
  
 <u>Function:</u>\
 Used to tokenize and parse a raw command string to a pointer to the correct *command_t* struct. Returns a *int* value based on success 
@@ -150,7 +164,9 @@ The raw input and the token and id of each argument are printed over the serial 
 
 #### commhand( )
 
-&emsp;_void commhand( command_t __*c__)_
+```cpp
+void commhand( command_t *c)
+```
  
 <u>Function:</u>\
 Used to execute a parsed command by dispatching on the command type stored in the *command_t* struct. Handles the *run*, *stop*, and *help* commands, and does nothing for any unrecognized command. Returns no value
@@ -180,7 +196,9 @@ __(Fall 2026 Update)__ This function is declared in the .h file but is **not cur
 
 #### commhand_mock( )
 
-&emsp;_int commhand_mock( command_t __*c__)_
+```cpp
+int commhand_mock( command_t *c)
+```
  
 <u>Function:</u>\
 Used to execute a parsed command by dispatching on the command type stored in the *command_t* struct to the mock hardware handlers. Handles the *run*, *stop*, *help*, and *set* commands. Returns an *int* value based on the result of the command
@@ -213,7 +231,9 @@ This is the function currently used to handle commands in place of *commhand( )*
 
 #### command_id
  
-&emsp;_enum command_id : uint8_t_
+```cpp
+enum command_id : uint8_t
+```
  
 <u>Function:</u>\
 Used to identify which command was parsed from the raw command string. Stored in the *cmd* field of the *command_t* struct and used by *commhand_mock( )* to select the correct behavior
@@ -236,7 +256,9 @@ Declared with a fixed underlying type of *uint8_t*, so each value of the enum is
  
 #### argument_id
  
-&emsp;_enum argument_id : uint8_t_
+```cpp
+enum argument_id : uint8_t
+```
  
 <u>Function:</u>\
 Used to identify the arguments parsed from the raw command string. Stored in the *args* array of the *command_t* struct and used by *commhand_mock( )* to select the axis, direction, or mode of a command
@@ -265,7 +287,9 @@ Uses a *uint8_t* underlying type like *command_id*. The axis values (*ARG_X*, *A
 
 #### Pin and Radio Macros
 
-&emsp;_#define RFM69_CS, RFM69_G0, RFM69_RST, SCK, MISO, MOSI, RF69_FREQ, GST_ADDRESS, SAT_ADDRESS, MAX_ARGS_
+```cpp
+#define RFM69_CS, RFM69_G0, RFM69_RST, SCK, MISO, MOSI, RF69_FREQ, GST_ADDRESS, SAT_ADDRESS, MAX_ARGS
+```
 
 <u>Function:</u>\
 Used to set the pin assignments, radio frequency, node addresses, and packet size limits for the RFM69 radio
@@ -290,7 +314,9 @@ The numbers in the comments next to the pins are the alternate pins from a previ
 
 #### status_code
 
-&emsp;_enum status_code : uint8_t_
+```cpp
+enum status_code : uint8_t
+```
 
 <u>Function:</u>\
 Used to report the result of executing a received command. Stored in the *status* field of the *resp_packet_t* struct and returned by *execute( )*
@@ -314,7 +340,9 @@ Uses a *uint8_t* underlying type like *command_id*, so a status fits in one byte
 
 #### cmd_packet_t
 
-&emsp;_typedef struct { uint8_t seq; uint8_t cmd; uint8_t args[MAX_ARGS]; } cmd_packet_t_
+```cpp
+typedef struct { uint8_t seq; uint8_t cmd; uint8_t args[MAX_ARGS]; } cmd_packet_t
+```
 
 <u>Function:</u>\
 The packet sent from the ground station to the satellite that carries one command
@@ -334,7 +362,9 @@ Because the enums are stored as *uint8_t* in the packet, they must be cast back 
 
 #### resp_packet_t
 
-&emsp;_typedef struct { uint8_t type; uint8_t seq; uint8_t status; uint8_t result; } resp_packet_t_
+```cpp
+typedef struct { uint8_t type; uint8_t seq; uint8_t status; uint8_t result; } resp_packet_t
+```
 
 <u>Function:</u>\
 The packet sent from the satellite back to the ground station as an acknowledgment of a command
@@ -352,7 +382,9 @@ __result__: the value returned by the command handler
 
 #### status_text( )
 
-&emsp;_const char* status_text(uint8_t __pack_stat__)_
+```cpp
+const char* status_text(uint8_t pack_stat)
+```
 
 <u>Function:</u>\
 Used to convert a status code into a human readable string. Returns a pointer to a string literal
@@ -370,7 +402,9 @@ The returned strings are literals, so they do not need to be freed
 
 #### set_up_SAT( )
 
-&emsp;_int set_up_SAT( void )_
+```cpp
+int set_up_SAT( void )
+```
 
 <u>Function:</u>\
 Used to initialize the RFM69 radio for the satellite. Returns an *int* value based on success
@@ -388,7 +422,9 @@ Unlike *set_up_GST( )*, this does not call *SPI.begin( )* with the custom pins, 
 
 #### build_packet( )
 
-&emsp;_bool build_packet(cmd_packet_t& __pkt__, uint8_t& __seqNum__, const command_t *__cmd__)_
+```cpp
+bool build_packet(cmd_packet_t& pkt, uint8_t& seqNum, const command_t *cmd)
+```
 
 <u>Function:</u>\
 Used to convert a parsed command into a packet that is ready to transmit. Returns *true* on success and *false* if no command was given
@@ -408,7 +444,9 @@ The *seqNum* parameter has the same name as the global *seqNum* and hides it. Th
 
 #### execute( )
 
-&emsp;_uint8_t execute(const cmd_packet_t& __p__, uint8_t& __result__)_
+```cpp
+uint8_t execute(const cmd_packet_t& p, uint8_t& result)
+```
 
 <u>Function:</u>\
 Used on the satellite to validate a received command packet and run it. Returns a *status_code*, and places the value from the command handler in *result*
@@ -444,7 +482,14 @@ The range checks depend on the order of the *argument_id* enum, so reordering it
 
 #### Global Variables
 
-&emsp;_NeoPixel_Pin, num_leds, NeoPixel, White, Blue, Gold_
+```cpp
+extern uint8_t NeoPixel_Pin
+extern uint8_t num_leds
+extern NeoPixel
+extern uint32_t White
+extern uint32_t Blue
+extern uint32_t Gold
+```
 
 <u>Function:</u>\
 Used to configure the NeoPixel LEDs on the satellite and set the colors used by the LED modes
@@ -465,7 +510,9 @@ Declared *extern* in *Led.h* and defined in *Led.cpp*. To change the number of L
 
 #### led_setup( )
 
-&emsp;_void led_setup( void )_
+```cpp
+void led_setup( void )
+```
 
 <u>Function:</u>\
 Used to initialize the NeoPixel strip. Returns no value
@@ -480,7 +527,9 @@ Calls *NeoPixel.begin( )*, sets the brightness to the maximum (*255*), then clea
 
 #### led_Safe( )
 
-&emsp;_int led_Safe(int __debug__)_
+```cpp
+int led_Safe(int debug)
+```
 
 <u>Function:</u>\
 Used to show the *Safe* LED mode, where a single white LED moves along the strip. Returns *6*
@@ -498,7 +547,9 @@ This is blocking and takes *num_leds* times 500 ms (3 seconds). The return value
 
 #### led_Standby( )
 
-&emsp;_int led_Standby(int __debug__)_
+```cpp
+int led_Standby(int debug)
+```
 
 <u>Function:</u>\
 Used to show the *Standby* LED mode, where every LED is solid blue. Returns *7*
@@ -516,7 +567,9 @@ This is blocking for 3 seconds. The return value is a placeholder ID
 
 #### led_Science( )
 
-&emsp;_int led_Science(int __debug__)_
+```cpp
+int led_Science(int debug)
+```
 
 <u>Function:</u>\
 Used to show the *Science* LED mode, where every LED is gold and then dims. Returns *8*
@@ -534,7 +587,9 @@ This is blocking for 6 seconds, so the radio cannot be serviced during it. The r
 
 #### set_mode( )
 
-&emsp;_int set_mode(uint8_t __mode__)_
+```cpp
+int set_mode(uint8_t mode)
+```
 
 <u>Function:</u>\
 Used to select and run an LED mode from an *argument_id*. Returns the value of the mode function that ran
@@ -550,7 +605,9 @@ Sets a local *debug* variable to *1* so serial messages are always printed, then
 
 #### axis_of_three
 
-&emsp;_extern const char* axis_of_three[]_
+```cpp
+extern const char* axis_of_three[]
+```
 
 <u>Function:</u>\
 Used to convert an axis to its name for serial output
@@ -568,7 +625,9 @@ There is no bounds check, so an axis outside *ARG_X* to *ARG_Z* reads outside th
 
 #### direction
 
-&emsp;_typedef enum { CC, CW } direction_
+```cpp
+typedef enum { CC, CW } direction
+```
 
 <u>Function:</u>\
 Used to identify the direction of the current through a wheel or magnetorquer
@@ -584,7 +643,9 @@ This is a normal *int* sized enum, unlike the *uint8_t* enums in *Types.h*. It i
 
 #### run_wheel_mock( )
 
-&emsp;_int run_wheel_mock(int __axis__, direction __dir__)_
+```cpp
+int run_wheel_mock(int axis, direction dir)
+```
 
 <u>Function:</u>\
 Mock of running attitude control in one axis and direction. Prints the action and returns an *int*
@@ -603,7 +664,9 @@ Mock function to be replaced with the real implementation for Sprint 2. No hardw
 
 #### stop_mock( )
 
-&emsp;_int stop_mock(int __axis__)_
+```cpp
+int stop_mock(int axis)
+```
 
 <u>Function:</u>\
 Mock of stopping attitude control in one axis. Returns *3*
@@ -621,7 +684,9 @@ The return value is a placeholder until the real hardware can be tested in the l
 
 #### stop_all_mock( )
 
-&emsp;_int stop_all_mock(void)_
+```cpp
+int stop_all_mock(void)
+```
 
 <u>Function:</u>\
 Mock of stopping attitude control in every axis. Returns *4*
@@ -639,7 +704,9 @@ This uses *Serial.print* instead of *Serial.println*, so the next serial message
 
 #### set_up_INA219( )
 
-&emsp;_int set_up_INA219( void )_
+```cpp
+int set_up_INA219( void )
+```
 
 <u>Function:</u>\
 Used to initialize the I2C bus and the INA219 current/voltage sensor so that measurements can be taken. Returns an *int* value based on success
@@ -657,7 +724,9 @@ The return values are a placeholder until proper error handling is implemented. 
 
 #### take_measurment( )
 
-&emsp;_void take_measurment( int __flag__)_
+```cpp
+void take_measurment( int flag)
+```
 
 <u>Function:</u>\
 Used to read the current sensor values from the INA219 and store them in the library's global variables. Optionally prints the readings to the serial port. Returns no value
@@ -673,9 +742,11 @@ Printing is optional because a *Serial* print inside an interrupt will crash the
 
 &nbsp;
 
-#### get_curr_SoC2( )
+#### get_curr_SoC( )
 
-&emsp;_float get_curr_SoC( void )_
+```cpp
+float get_curr_SoC( void )
+```
 
 <u>Function:</u>\
 Used to estimate the battery's current state of charge (SoC) by tracking the remaining charge in mAh. Returns a *float* value between *0.0* and *1.0*
@@ -697,4 +768,3 @@ The Logger source code files are not used in the Satellite as of this moment. Ca
 
 [1]:https://github.com/evanharbison02/Group-3-Small-Satellite-Repository-/wiki/Repository-Conduct-Guide#pre-commit-check
 [2]:https://github.com/evanharbison02/Group-3-Small-Satellite-Repository-/wiki/Repository-Conduct-Guide
-  
