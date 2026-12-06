@@ -3,7 +3,7 @@
 
 # Team Zenith's Small Satellite Repository Wiki
 
-The following is a Wiki WVU's Small Satellite Group 3. This will include any in-depth documentations and or how-to guides for getting started. This will be periodically updated as the project goes on. 
+The following is a Wiki WVU's Small Satellite Group 3. This will include any in-depth documentations and or how-to guides for getting started. This will be periodically updated as the project goes on. To become familiar with the project feel free to watch this [welcome video](https://www.youtube.com/watch?v=MLY6kcSK5L4)
 
 ## Wiki Pages 
 
@@ -19,6 +19,7 @@ This will include a
 - [Satellite System Manual]
 - [Ground Station System Manual]
 - [User Manual]
+
  
 
 [Startup Guide]:https://github.com/evanharbison02/Group-3-Small-Satellite-Repository-/wiki/Start%E2%80%90up-Guide
