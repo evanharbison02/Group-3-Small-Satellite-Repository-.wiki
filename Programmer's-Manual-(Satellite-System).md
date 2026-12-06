@@ -8,6 +8,23 @@ The manual is split into two sections:
 
 Each serves a different function in the mission, so each uses its own functions, data types, interfaces, algorithms, and logic. Any differences between the two are noted in the relevant section.
 
+## Development Methodology 
+
+### A Typical Workflow
+
+1. **Pull** the latest changes so you start from the most recent version.
+2. Make your changes on your computer. If the work is large or unfinished, it is suggested to do it on a **feature branch** rather than `main`.
+3. **Commit** your changes with a clear message describing what you changed and why.
+4. Complete the [Pre-Commit Check][1] in the [Repository Conduct Guide][2] .
+5. **Push** your commits to GitHub.
+
+### Tips for Beginners
+
+- **Commit often.** Small commits with clear messages are easier to understand and easier to undo than one huge commit.
+- **Pull before you start working.** This reduces the chance of conflicts with a teammate's changes.
+- **Do not panic if something goes wrong.** Because Git keeps a history of every change, almost anything can be recovered. If you are unsure, ask the team before trying to fix it yourself.
+- If Git won't let you switch branches because of unsaved changes, commit them or stash them first.
+
 ## Source Libraries 
 
 ### Comhand.h
@@ -678,5 +695,6 @@ This function was generated with AI assistant. The unsigned subtraction used to 
 
 The Logger source code files are not used in the Satellite as of this moment. Can be used for logging errors, alerts, and other messages to be sent to the Ground Staion.
 
-
+[1]:https://github.com/evanharbison02/Group-3-Small-Satellite-Repository-/wiki/Repository-Conduct-Guide#pre-commit-check
+[2]:https://github.com/evanharbison02/Group-3-Small-Satellite-Repository-/wiki/Repository-Conduct-Guide
   
