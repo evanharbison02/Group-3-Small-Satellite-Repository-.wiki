@@ -4,7 +4,7 @@ This guide is for members of Group 3, or anyone who wants to learn how to use Gi
 
 If you are hesitant to do this on your own, you are welcome to ask me for help during class time. To save time, I suggest that you install VS Code (Part 5) and complete Step 1 of creating a GitHub account (Part 3) before meeting with me.
 
-## What are Git and GitHub?
+## What is Git and GitHub?
 
 Git is a "save history" for a project, like version history in Google Docs. It records every change, who made it, and when, so you can always go back to an earlier version. It also lets many people work on the same project at once without overwriting each other's work.
 
