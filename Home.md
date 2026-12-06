@@ -1,5 +1,5 @@
 
-<img width="843.33" height="240" alt="Zenith Horz Color" src="https://github.com/user-attachments/assets/78ce2474-6995-4e9d-9063-f67cfebe8fe5" />
+<img width="640" height="360" alt="Zenith Vert Color" src="https://github.com/user-attachments/assets/e7107747-0b04-439c-a682-5297b9f0ed19" />
 
 # Team Zenith's Small Satellite Repository Wiki
 
