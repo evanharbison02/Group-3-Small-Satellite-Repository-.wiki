@@ -1,14 +1,41 @@
 # Getting Started
 
-This guide is for members of Group 3, or anyone who wants to learn how to use Git and GitHub. It will help you get set up quickly.
+This guide is for members of Group 3, or anyone who wants to learn how to use Git, GitHub and the other software tools used in this project. I hope this will help you get set up for the project.
 
-If you are hesitant to do this on your own, you are welcome to ask me for help during class time. To save time, I suggest that you install VS Code (Part 5) and complete Step 1 of creating a GitHub account (Part 3) before meeting with me.
+**Note:** I will not go into too much detail on how to use some of the tools and software involved. If you have any questions, I suggest looking them up on your own and getting your hands dirty by experimenting with them. This is a low-stakes project, so do not feel nervous about "breaking" anything. The software and tools will let you know if you're doing something wrong. 
 
 ## What is Git and GitHub?
 
+### What is Git?
+
 Git is a "save history" for a project, like version history in Google Docs. It records every change, who made it, and when, so you can always go back to an earlier version. It also lets many people work on the same project at once without overwriting each other's work.
 
-GitHub is the website where the project is stored online so teams can share it. It hosts the project and makes it easier to interact with.
+Git runs on your own computer. Each person has their own full copy of the project, so you can work, experiment, and make mistakes without affecting anyone else until you choose to share your changes.
+
+### What is GitHub?
+
+GitHub is the website where the project is stored online so teams can share it. It hosts the project and makes it easier to interact with. If Git is the save history, GitHub is the shared place where everyone's copy of that history is kept in sync.
+
+Besides storing the code, GitHub also provides:
+
+- **Wiki:** pages for project documentation.
+- **Discussions:** a place for announcements and conversations.
+- **Issues:** a way to track bugs, tasks, and ideas.
+
+### Key Terms
+
+| Term | Meaning |
+| --- | --- |
+| **Repository (repo)** | The project folder, including all of its files and its full history. |
+| **Clone** | Download a copy of the repository from GitHub to your computer. You only do this once. |
+| **Commit** | A saved snapshot of your changes, with a short message describing what you did. Think of it as a save point. |
+| **Push** | Upload your commits from your computer to GitHub so the team can see them. |
+| **Pull** | Download the latest changes from GitHub to your computer so you are up to date. |
+| **Sync** | A shortcut found in tools like GitHub Desktop and VS Code that pulls the latest changes and then pushes your commits in one step. |
+| **Branch** | A separate line of work. Changes on a branch do not affect the main code until you choose to bring them in. |
+| **Checkout** | Switch to a different branch (or an older commit). Your files change to match whatever you check out. |
+| **Stash** | Temporarily set aside changes you have not committed yet, so you can switch branches or pull with a clean workspace. You can bring them back later. |
+| **`main`** | The primary branch, which should always contain working code. |
 
 ## Part 1: Installing Git
 
