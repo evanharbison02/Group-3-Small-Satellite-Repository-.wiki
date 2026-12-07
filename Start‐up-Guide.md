@@ -1,3 +1,5 @@
+<img width="201" height="180" alt="Zenith Icon Color" src="https://github.com/user-attachments/assets/027295bb-7bc3-446a-9e22-6ef83ec5c114" />
+
 # Getting Started
 
 This guide is for members of Group 3, or anyone who wants to learn how to use Git, GitHub and the other software tools used in this project. I hope this will help you get set up for the project.
