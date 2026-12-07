@@ -1,3 +1,5 @@
+<img width="201" height="180" alt="Zenith Icon Color" src="https://github.com/user-attachments/assets/027295bb-7bc3-446a-9e22-6ef83ec5c114" />
+
 # Repository Conduct Guide
 
 This guide sets out the rules that every team member must follow when contributing to the Satellite codebase. It also covers the repository life cycle and action plans for possible events.
