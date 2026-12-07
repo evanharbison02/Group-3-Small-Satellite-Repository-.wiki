@@ -1,3 +1,5 @@
+<img width="201" height="180" alt="Zenith Icon Color" src="https://github.com/user-attachments/assets/027295bb-7bc3-446a-9e22-6ef83ec5c114" />
+
 # Ground Station System Programmer's Manual
 This manual documents the functions, data types, and interfaces in the ground station system's source code. It is meant to help future programmers understand, modify, and extend the system by explaining how the code is designed and implemented 
 
