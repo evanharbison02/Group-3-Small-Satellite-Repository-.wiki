@@ -8,6 +8,8 @@ The manual is split into two sections:
 
 Each serves a different function in the mission, so each uses its own functions, data types, interfaces, algorithms, and logic. Any differences between the two are noted in the relevant section.
 
+The code for the Ground Station is written in C and C++ language, feel free to refer to this [C Tutorial][1] and [C++ Tutorial][2] for more help.   
+
 ## Development Methodology 
 
 ### A Typical Workflow
@@ -15,7 +17,7 @@ Each serves a different function in the mission, so each uses its own functions,
 1. **Pull** the latest changes so you start from the most recent version.
 2. Make your changes on your computer. If the work is large or unfinished, it is suggested to do it on a **feature branch** rather than `main`.
 3. **Commit** your changes with a clear message describing what you changed and why.
-4. Complete the [Pre-Commit Check][1] in the [Repository Conduct Guide][2] .
+4. Complete the [Pre-Commit Check][3] in the [Repository Conduct Guide][4] .
 5. **Push** your commits to GitHub.
 
 ### Tips for Beginners
@@ -760,5 +762,7 @@ This uses *Serial.print* instead of *Serial.println*, so the next serial message
 
 The Logger source code files are only used to print the boot logo to the serial monitor. Can be used for mapping errors, alerts, and other messages from the Satalite or error with in the Ground Station Code.
 
-[1]:https://github.com/evanharbison02/Group-3-Small-Satellite-Repository-/wiki/Repository-Conduct-Guide#pre-commit-check
-[2]:https://github.com/evanharbison02/Group-3-Small-Satellite-Repository-/wiki/Repository-Conduct-Guide
+[1]:https://www.w3schools.com/c/
+[2]:https://www.w3schools.com/cpp/
+[3]:https://github.com/evanharbison02/Group-3-Small-Satellite-Repository-/wiki/Repository-Conduct-Guide#pre-commit-check
+[4]:https://github.com/evanharbison02/Group-3-Small-Satellite-Repository-/wiki/Repository-Conduct-Guide
