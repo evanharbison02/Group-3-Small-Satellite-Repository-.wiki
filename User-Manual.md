@@ -1,3 +1,5 @@
+<img width="201" height="180" alt="Zenith Icon Color" src="https://github.com/user-attachments/assets/027295bb-7bc3-446a-9e22-6ef83ec5c114" />
+
 # User Manual
 
 ## Getting The System Running
